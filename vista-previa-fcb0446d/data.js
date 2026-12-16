@@ -83,7 +83,8 @@ window.SITE = {
         { n: 102, nombre: "Alitas / Jamoncito de pollo", nuevo: true, desc: "6 Unidades | Con Salsa Barbacoa", precio: ["5,50€"] },
         { n: 103, nombre: "Croquetas de pollo", desc: "7 Unidades | Salsa alioli 1€", precio: ["6,00€"] },
         { n: 104, nombre: "Nachos Mexicanos", desc: "Con queso Cheddar y Guacamole", precio: ["6,00€"] },
-        { n: 105, nombre: "Tequeños de queso blanco", desc: "6 Unidades | Mermelada de arándanos 1€", precio: ["7,00€"] }
+        { n: 105, nombre: "Tequeños de queso blanco", desc: "6 Unidades | Mermelada de arándanos 1€", precio: ["7,00€"] },
+        { n: 66, nombre: "Nachos especiales", chili: true, desc: "Nachos al horno con carne picada, jalapeños, salsa, guacamole, queso cheddar y queso amarillo", precio: ["8,00€"] }
       ],
       pie: "salsas"
     },
