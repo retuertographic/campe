@@ -27,7 +27,10 @@ window.SITE = {
     { n: 80, nombre: "Salsa BBQ, alioli o mermelada de arándanos", precio: "1,00€" },
     { n: 81, nombre: "Kétchup y mayonesa", desc: "4 sobres pequeños de kétchup y 4 de mayonesa", precio: "1,00€" },
     { n: 82, nombre: "Guacamole", nuevo: true, precio: "1,50€" },
-    { n: 83, nombre: "Salsa kebab, verde, roja o de queso cheddar", nuevo: true, precio: "" }
+    { n: 83, nombre: "Salsa kebab", nuevo: true, precio: "1,00€" },
+    { n: 84, nombre: "Salsa verde", nuevo: true, precio: "1,00€" },
+    { n: 85, nombre: "Salsa roja", nuevo: true, precio: "1,00€" },
+    { n: 86, nombre: "Salsa de queso cheddar", nuevo: true, precio: "1,00€" }
   ],
 
   secciones: [
