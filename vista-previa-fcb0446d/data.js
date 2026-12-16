@@ -129,6 +129,7 @@ window.SITE = {
         { n: 62, nombre: "Quesadilla de chile con carne", chili: true, desc: "Frijoles con carne picada, salsa de tomate, queso y chile | Opción sin picante", precio: ["5,50€"] },
         { n: 63, nombre: "Quesadilla mexicana", chili: true, desc: "Carne picada, jalapeños y queso", precio: ["5,50€"] },
         { n: 64, nombre: "Quesadilla de jamón y queso", desc: "Jamón y queso", precio: ["5,50€"] },
+        { n: 104, nombre: "Nachos Mexicanos", desc: "Con queso Cheddar y Guacamole", precio: ["6,00€"] },
         { n: 65, nombre: "Jalapeños rellenos", chili: true, desc: "6 Unidades | Jalapeños rellenos de queso crema", precio: ["7,00€"] },
         { n: 66, nombre: "Nachos especiales", chili: true, desc: "Nachos al horno con carne picada, jalapeños, salsa, guacamole, queso cheddar y queso amarillo", precio: ["8,00€"] }
       ],
