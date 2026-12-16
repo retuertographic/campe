@@ -115,7 +115,8 @@ window.SITE = {
         { n: 53, nombre: "Arepa mechada con queso", desc: "Carne mechada y queso", precio: ["6,00€"] },
         { n: 54, nombre: "Arepa Campesina", desc: "Carne mechada, queso, huevo y bacon", precio: ["7,00€"] }
       ],
-      nota: ["Todas las arepas vienen con queso.", "Elige una salsa: kebab, verde, roja o queso cheddar."]
+      nota: ["Todas las arepas vienen con queso.", "Elige una salsa: kebab, verde, roja o queso cheddar."],
+      pie: "salsas"
     },
     {
       id: "mexicana", menu: "Comida Mexicana", titulo: "COMIDA MEXICANA", leyendaPicante: true,
@@ -127,7 +128,8 @@ window.SITE = {
         { n: 64, nombre: "Quesadilla de jamón y queso", desc: "Jamón y queso", precio: ["5,50€"] },
         { n: 65, nombre: "Jalapeños rellenos", chili: true, desc: "6 Unidades | Jalapeños rellenos de queso crema", precio: ["7,00€"] },
         { n: 66, nombre: "Nachos especiales", chili: true, desc: "Nachos con carne picada, jalapeños, salsa y guacamole", precio: ["8,00€"] }
-      ]
+      ],
+      pie: "salsas"
     },
     {
       id: "bebidas", menu: "Bebidas", titulo: "REFRESCOS Y AGUA",
