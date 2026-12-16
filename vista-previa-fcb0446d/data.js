@@ -122,7 +122,7 @@ window.SITE = {
       pie: "salsas"
     },
     {
-      id: "mexicana", menu: "Comida Mexicana", titulo: "COMIDA MEXICANA", leyendaPicante: true,
+      id: "mexicana", menu: "Mexicana", titulo: "MEXICANA", leyendaPicante: true,
       platos: [
         { n: 60, nombre: "Fajitas", desc: "A elegir: pollo desmenuzado en salsa o carne mechada | Incluyen queso, lechuga y tomate", precio: ["5,00€"] },
         { n: 61, nombre: "Mazorca de maíz", desc: "2 Unidades | Mazorca de maíz y piña, preparadas al horno con ajo, mantequilla y orégano", precio: ["5,00€"] },
