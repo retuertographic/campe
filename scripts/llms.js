@@ -67,7 +67,7 @@ S.secciones.forEach(function (sec) {
 L.push("");
 L.push("## Salsas");
 L.push("");
-S.salsas.forEach(function (p) { L.push(plato({ n: p.n, nombre: p.nombre, nuevo: p.nuevo, desc: p.desc, precio: [p.precio] })); });
+S.salsas.forEach(function (p) { L.push(plato({ n: p.n, nombre: p.nombre, nuevo: p.nuevo, chili: p.chili, desc: p.desc, precio: [p.precio] })); });
 L.push("");
 L.push("## Optional");
 L.push("");

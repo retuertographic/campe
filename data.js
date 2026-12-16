@@ -26,7 +26,11 @@ window.SITE = {
   salsas: [
     { n: 80, nombre: "Salsa BBQ, alioli o mermelada de arándanos", precio: "1,00€" },
     { n: 81, nombre: "Kétchup y mayonesa", desc: "4 sobres pequeños de kétchup y 4 de mayonesa", precio: "1,00€" },
-    { n: 82, nombre: "Guacamole", nuevo: true, precio: "1,50€" }
+    { n: 82, nombre: "Salsa kebab", nuevo: true, precio: "1,00€" },
+    { n: 83, nombre: "Salsa verde", nuevo: true, precio: "1,00€" },
+    { n: 84, nombre: "Salsa roja", nuevo: true, chili: true, precio: "1,00€" },
+    { n: 85, nombre: "Salsa de queso cheddar", nuevo: true, precio: "1,00€" },
+    { n: 86, nombre: "Guacamole", nuevo: true, precio: "1,50€" }
   ],
 
   secciones: [
@@ -78,8 +82,9 @@ window.SITE = {
         { n: 101, nombre: "Nuggets de pollo", desc: "8 Unidades | Salsa Barbacoa 1€", precio: ["5,00€"] },
         { n: 102, nombre: "Alitas / Jamoncito de pollo", nuevo: true, desc: "6 Unidades | Con Salsa Barbacoa", precio: ["5,50€"] },
         { n: 103, nombre: "Croquetas de pollo", desc: "7 Unidades | Salsa alioli 1€", precio: ["6,00€"] },
-        { n: 104, nombre: "Nachos Mexicanos", nuevo: true, desc: "Con queso Cheddar y Guacamole", precio: ["6,00€"] },
-        { n: 105, nombre: "Tequeños de queso blanco", desc: "6 Unidades | Mermelada de arándanos 1€", precio: ["7,00€"] }
+        { n: 104, nombre: "Nachos Mexicanos", desc: "Con queso Cheddar y Guacamole", precio: ["6,00€"] },
+        { n: 105, nombre: "Tequeños de queso blanco", desc: "6 Unidades | Mermelada de arándanos 1€", precio: ["7,00€"] },
+        { n: 66, nombre: "Nachos especiales", chili: true, desc: "Nachos al horno con carne picada, jalapeños, salsa, guacamole, queso cheddar y queso amarillo", precio: ["8,00€"] }
       ],
       pie: "salsas"
     },
@@ -102,6 +107,32 @@ window.SITE = {
         { n: 93, nombre: "Salchipapas", nuevo: true, desc: "Con Queso Amarillo", precio: ["7,00€"] },
         { n: 94, nombre: "Papas con carne mechada", desc: "Carne Mechada y Queso Amarillo", precio: ["8,00€"] },
         { n: 95, nombre: "Papas La Campesina", desc: "Pollo Desmechado, Carne Mechada, Jamón y Queso", precio: ["10,00€"] }
+      ],
+      pie: "salsas"
+    },
+    {
+      id: "arepas", menu: "Arepas", titulo: "AREPAS",
+      platos: [
+        { n: 50, nombre: "Arepa Reina", desc: "Pollo desmenuzado, mayonesa y queso", precio: ["5,00€"] },
+        { n: 51, nombre: "Arepa de pollo en salsa", desc: "Pollo desmenuzado en salsa y queso", precio: ["5,00€"] },
+        { n: 52, nombre: "Arepa de jamón y queso", desc: "Jamón y queso", precio: ["5,00€"] },
+        { n: 53, nombre: "Arepa mechada con queso", desc: "Carne mechada y queso", precio: ["6,00€"] },
+        { n: 54, nombre: "Arepa Campesina", desc: "Carne mechada, queso, huevo y bacon", precio: ["7,00€"] }
+      ],
+      nota: ["Todas las arepas vienen con queso.", "Elige una salsa: kebab, verde, roja o queso cheddar."],
+      pie: "salsas"
+    },
+    {
+      id: "mexicana", menu: "Mexicana", titulo: "MEXICANA", leyendaPicante: true,
+      platos: [
+        { n: 60, nombre: "Fajitas", desc: "A elegir: pollo desmenuzado en salsa o carne mechada | Incluyen queso, lechuga y tomate", precio: ["5,00€"] },
+        { n: 61, nombre: "Mazorca de maíz", desc: "2 Unidades | Mazorcas de maíz al horno con ajo, mantequilla y orégano", precio: ["5,00€"] },
+        { n: 62, nombre: "Quesadilla de chile con carne", chili: true, desc: "Frijoles con carne picada, salsa de tomate, queso y chile | Opción sin picante", precio: ["5,50€"] },
+        { n: 63, nombre: "Quesadilla mexicana", chili: true, desc: "Carne picada, jalapeños y queso", precio: ["5,50€"] },
+        { n: 64, nombre: "Quesadilla de jamón y queso", desc: "Jamón y queso", precio: ["5,50€"] },
+        { n: 104, nombre: "Nachos Mexicanos", desc: "Con queso Cheddar y Guacamole", precio: ["6,00€"] },
+        { n: 65, nombre: "Jalapeños rellenos", chili: true, desc: "6 Unidades | Jalapeños rellenos de queso crema", precio: ["7,00€"] },
+        { n: 66, nombre: "Nachos especiales", chili: true, desc: "Nachos al horno con carne picada, jalapeños, salsa, guacamole, queso cheddar y queso amarillo", precio: ["8,00€"] }
       ],
       pie: "salsas"
     },
