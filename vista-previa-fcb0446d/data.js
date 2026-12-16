@@ -26,11 +26,11 @@ window.SITE = {
   salsas: [
     { n: 80, nombre: "Salsa BBQ, alioli o mermelada de arándanos", precio: "1,00€" },
     { n: 81, nombre: "Kétchup y mayonesa", desc: "4 sobres pequeños de kétchup y 4 de mayonesa", precio: "1,00€" },
-    { n: 82, nombre: "Guacamole", nuevo: true, precio: "1,50€" },
-    { n: 83, nombre: "Salsa kebab", nuevo: true, precio: "1,00€" },
-    { n: 84, nombre: "Salsa verde", nuevo: true, precio: "1,00€" },
-    { n: 85, nombre: "Salsa roja", nuevo: true, precio: "1,00€" },
-    { n: 86, nombre: "Salsa de queso cheddar", nuevo: true, precio: "1,00€" }
+    { n: 82, nombre: "Salsa kebab", nuevo: true, precio: "1,00€" },
+    { n: 83, nombre: "Salsa verde", nuevo: true, precio: "1,00€" },
+    { n: 84, nombre: "Salsa roja", nuevo: true, chili: true, precio: "1,00€" },
+    { n: 85, nombre: "Salsa de queso cheddar", nuevo: true, precio: "1,00€" },
+    { n: 86, nombre: "Guacamole", nuevo: true, chili: true, precio: "1,50€" }
   ],
 
   secciones: [
@@ -125,12 +125,12 @@ window.SITE = {
       id: "mexicana", menu: "Mexicana", titulo: "MEXICANA", leyendaPicante: true,
       platos: [
         { n: 60, nombre: "Fajitas", desc: "A elegir: pollo desmenuzado en salsa o carne mechada | Incluyen queso, lechuga y tomate", precio: ["5,00€"] },
-        { n: 61, nombre: "Mazorca de maíz", desc: "2 Unidades | Mazorca de maíz y piña, preparadas al horno con ajo, mantequilla y orégano", precio: ["5,00€"] },
+        { n: 61, nombre: "Mazorca de maíz", desc: "2 Unidades | Mazorcas de maíz al horno con ajo, mantequilla y orégano", precio: ["5,00€"] },
         { n: 62, nombre: "Quesadilla de chile con carne", chili: true, desc: "Frijoles con carne picada, salsa de tomate, queso y chile | Opción sin picante", precio: ["5,50€"] },
         { n: 63, nombre: "Quesadilla mexicana", chili: true, desc: "Carne picada, jalapeños y queso", precio: ["5,50€"] },
         { n: 64, nombre: "Quesadilla de jamón y queso", desc: "Jamón y queso", precio: ["5,50€"] },
         { n: 65, nombre: "Jalapeños rellenos", chili: true, desc: "6 Unidades | Jalapeños rellenos de queso crema", precio: ["7,00€"] },
-        { n: 66, nombre: "Nachos especiales", chili: true, desc: "Nachos con carne picada, jalapeños, salsa y guacamole", precio: ["8,00€"] }
+        { n: 66, nombre: "Nachos especiales", chili: true, desc: "Nachos al horno con carne picada, jalapeños, salsa, guacamole, queso cheddar y queso amarillo", precio: ["8,00€"] }
       ],
       pie: "salsas"
     },

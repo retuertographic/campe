@@ -24,7 +24,7 @@
   function salsas() {
     return '<div class="salsas">' + S.salsas.map(function (p) {
       return '<div class="salsa"><div><span class="num">' + p.n + "-</span><b>" + esc(p.nombre) + "</b>" +
-        (p.nuevo ? NUEVO : "") + (p.desc ? "<small>" + esc(p.desc) + "</small>" : "") +
+        (p.chili ? CHILI : "") + (p.nuevo ? NUEVO : "") + (p.desc ? "<small>" + esc(p.desc) + "</small>" : "") +
         '</div><span class="salsa-price">' + p.precio + "</span></div>";
     }).join("") + "</div>";
   }
