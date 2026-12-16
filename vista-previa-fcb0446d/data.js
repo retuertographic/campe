@@ -30,7 +30,7 @@ window.SITE = {
     { n: 83, nombre: "Salsa verde", nuevo: true, precio: "1,00€" },
     { n: 84, nombre: "Salsa roja", nuevo: true, chili: true, precio: "1,00€" },
     { n: 85, nombre: "Salsa de queso cheddar", nuevo: true, precio: "1,00€" },
-    { n: 86, nombre: "Guacamole", nuevo: true, chili: true, precio: "1,50€" }
+    { n: 86, nombre: "Guacamole", nuevo: true, precio: "1,50€" }
   ],
 
   secciones: [
